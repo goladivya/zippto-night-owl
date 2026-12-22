@@ -1,0 +1,7 @@
+scenario,stores_open,orders,orders_per_sn,cm_per_order,total_cm_8w_inr,annualized_cm_inr
+Baseline (Actual W9-W16),16,29343,32.7,-21.52,-631513.0,-4104837.0
+"Remove free-delivery waiver (Rs 25 fee, constant vol)",16,29343,32.7,-8.1,-237663.0,-1544812.0
+Remove waiver + drop NIGHT15 promo (constant vol),16,29343,32.7,-5.71,-167686.0,-1089959.0
+BLR + MUM only (close GUR & HYD nights),8,19043,42.5,-5.37,-102237.0,-664542.0
+BLR + MUM only + Rs 25 fee + no NIGHT15 (constant vol),8,19043,42.5,10.45,198948.0,1293159.0
+"Trim window to 00-02 IST (if store cost halves to Rs 1,150)",16,21077,23.5,-0.31,-6509.0,-42312.0

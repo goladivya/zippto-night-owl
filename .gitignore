@@ -1,0 +1,13 @@
+# Large raw & local warehouse files (rebuilt via src/02_build_db.py)
+data/raw/*.zip
+data/raw/orders.csv
+data/processed/zippto.db
+data/processed/orders_since_launch.csv.gz
+
+# Python cache & envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+.streamlit/secrets.toml

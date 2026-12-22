@@ -1,0 +1,4 @@
+segment,users,pre_day_orders_per_user,post_day_orders_per_user,delta_day_orders,delta_day_pct,post_night_orders_per_user
+0 night orders,33032,3.399,3.437,0.038,1.12,0.0
+1 night order,1281,3.34,3.425,0.086,2.57,1.0
+2+ night orders,7687,3.473,3.441,-0.032,-0.91,3.651
